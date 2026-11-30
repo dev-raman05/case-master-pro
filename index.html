@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <div class="app-shell" id="app-shell">
@@ -185,9 +185,9 @@
       <div class="section-block" style="margin-bottom:10px;">
         <strong class="block-label">Reading Scale</strong>
         <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
-          <button type="button" class="btn btn-sm" data-set-font="compact" style="flex:1 1 90px;">Compact (10.5px)</button>
-          <button type="button" class="btn btn-sm" data-set-font="normal" style="flex:1 1 90px;">Default (11.5px)</button>
-          <button type="button" class="btn btn-sm" data-set-font="comfortable" style="flex:1 1 90px;">Relaxed (12.5px)</button>
+          <button type="button" class="btn btn-sm" data-set-font="compact" style="flex:1 1 90px;">Compact</button>
+          <button type="button" class="btn btn-sm" data-set-font="normal" style="flex:1 1 110px;">Default (100% Zoom)</button>
+          <button type="button" class="btn btn-sm" data-set-font="comfortable" style="flex:1 1 90px;">Large</button>
         </div>
       </div>
 
@@ -239,7 +239,7 @@
 
   <!-- Keyboard Shortcuts Modal (?) -->
   <div class="modal-backdrop" id="shortcuts-modal">
-    <div class="modal-card" style="max-width:560px;">
+    <div class="modal-card" style="max-width:680px;">
       <div class="modal-head">
         <h3>Keyboard Workflow &amp; Shortcuts</h3>
         <button type="button" class="btn btn-sm" id="close-shortcuts-btn">✕</button>
@@ -275,6 +275,6 @@
   <script src="data/cases_core.js"></script>
   <script src="data/cases_product.js"></script>
   <script src="data/cases_consulting.js"></script>
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

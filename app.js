@@ -1176,7 +1176,7 @@
       <div class="card-flat" style="margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;">
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;flex:1 1 240px;min-width:0;">
           <strong style="font-size:0.9rem;">Active Case:</strong>
-          <select class="select" id="guided-case-select" style="width:100%;max-width:420px;min-width:0;">
+          <select class="select" id="guided-case-select" style="width:100%;max-width:520px;min-width:0;">
             ${CASES.map(p => `<option value="${esc(p.id)}" ${p.id === c.id ? 'selected' : ''}>[L${p.difficulty}] ${esc(p.title)} · ${esc(p.category)}</option>`).join('')}
           </select>
         </div>
@@ -1657,7 +1657,7 @@
     if (tab === 'cheatsheet') {
       body = `
         <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;" class="no-print">
-          <input type="text" class="input" id="cs-search" style="width:100%;max-width:320px;flex:1 1 200px;min-width:0;" placeholder="Filter formulas, RCA, GTM, A/B..." value="${esc(cheatSearch)}" />
+          <input type="text" class="input" id="cs-search" style="width:100%;max-width:390px;flex:1 1 200px;min-width:0;" placeholder="Filter formulas, RCA, GTM, A/B..." value="${esc(cheatSearch)}" />
           <button type="button" class="btn btn-secondary btn-sm" id="print-cs-btn">Print Cheat Sheet</button>
         </div>
         <div class="grid-2" id="cs-grid-container">${renderCheatSheetCards(cheatSearch)}</div>
@@ -1670,7 +1670,7 @@
             <button type="button" class="sub-seg-btn ${sub === 'primers' ? 'active' : ''}" data-primer-sub="primers">Industry Primers (${(REF.industryPrimers || []).length})</button>
             <button type="button" class="sub-seg-btn ${sub === 'flows' ? 'active' : ''}" data-primer-sub="flows">App User Flows (${(REF.userFlows || []).length})</button>
           </div>
-          <input type="text" class="input" id="primer-search" style="width:100%;max-width:300px;" placeholder="Filter industries or apps..." value="${esc(primerSearch)}" />
+          <input type="text" class="input" id="primer-search" style="width:100%;max-width:370px;" placeholder="Filter industries or apps..." value="${esc(primerSearch)}" />
         </div>
         <div id="primers-flows-container">${renderPrimersAndFlowsHtml(primerSearch)}</div>
       `;
@@ -1691,7 +1691,7 @@
         <div class="flashcard-stage">
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
             <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-              <select class="select" id="fc-cat" style="width:150px;max-width:100%;">
+              <select class="select" id="fc-cat" style="width:185px;max-width:100%;">
                 ${cats.map(c => `<option ${flashState.category === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}
               </select>
               <label style="font-size:0.9rem;display:flex;align-items:center;gap:5px;cursor:pointer;">
@@ -1711,11 +1711,11 @@
               </div>
               <div class="flashcard-body">
                 ${!flashState.flipped ? `
-                  <h2 style="margin:0;font-size:1.22rem;max-width:520px;width:100%;">${esc(card.front)}</h2>
+                  <h2 style="margin:0;font-size:1.22rem;max-width:620px;width:100%;">${esc(card.front)}</h2>
                   <div style="margin-top:6px;font-size:0.86rem;color:var(--text-dim);">Click card or press <kbd class="keycap">Space</kbd> / <kbd class="keycap">f</kbd> to flip</div>
                 ` : `
-                  <div style="font-size:1.12rem;font-weight:600;color:var(--accent-bright);white-space:pre-line;max-width:520px;width:100%;">${esc(card.back)}</div>
-                  <div class="tip-box" style="max-width:520px;text-align:left;">${esc(card.tip)}</div>
+                  <div style="font-size:1.12rem;font-weight:600;color:var(--accent-bright);white-space:pre-line;max-width:620px;width:100%;">${esc(card.back)}</div>
+                  <div class="tip-box" style="max-width:620px;text-align:left;">${esc(card.tip)}</div>
                 `}
               </div>
             </div>
